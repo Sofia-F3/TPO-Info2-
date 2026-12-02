@@ -11,7 +11,7 @@ uint32_t PERIODO_SERVO = 20000;
 
 Servo::Servo(uint32_t angulo, uint8_t puerto, uint8_t pin) :
 		miPWM(puerto, pin) {
-	uint32_t tOn = 1000 + (angulo* 1000) / 180;
+	uint32_t tOn = 500 + (angulo* 1900) / 180;
 	this->inicializar(PERIODO_SERVO, tOn);
 }
 

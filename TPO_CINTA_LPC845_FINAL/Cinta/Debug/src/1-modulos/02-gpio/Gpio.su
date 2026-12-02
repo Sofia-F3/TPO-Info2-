@@ -1,0 +1,22 @@
+/home/martina/Documentos/facultad/info2/Cinta/Cinta/src/1-modulos/01-pin/in/Inputs.h:19:3:Inputs::Inputs()	16	static
+/home/martina/Documentos/facultad/info2/Cinta/Cinta/src/1-modulos/01-pin/in/Inputs.h:23:11:Inputs::~Inputs()	16	static
+/home/martina/Documentos/facultad/info2/Cinta/Cinta/src/1-modulos/01-pin/in/Inputs.h:23:11:virtual Inputs::~Inputs()	16	static
+/home/martina/Documentos/facultad/info2/Cinta/Cinta/src/1-modulos/01-pin/out/Outputs.h:44:3:Outputs::Outputs()	16	static
+/home/martina/Documentos/facultad/info2/Cinta/Cinta/src/1-modulos/01-pin/out/Outputs.h:50:11:Outputs::~Outputs()	16	static
+/home/martina/Documentos/facultad/info2/Cinta/Cinta/src/1-modulos/01-pin/out/Outputs.h:50:11:virtual Outputs::~Outputs()	16	static
+../src/1-modulos/02-gpio/Gpio.h:79:3:Gpio::~Gpio()	16	static
+../src/1-modulos/02-gpio/Gpio.h:79:3:virtual Gpio::~Gpio()	16	static
+../src/1-modulos/02-gpio/Gpio.cpp:48:1:Gpio::Gpio(uint8_t, uint8_t, uint8_t, uint8_t, uint8_t)	24	static
+../src/1-modulos/02-gpio/Gpio.cpp:80:9:virtual uint8_t Gpio::SetPin()	16	static
+../src/1-modulos/02-gpio/Gpio.cpp:93:9:virtual uint8_t Gpio::ClrPin()	16	static
+../src/1-modulos/02-gpio/Gpio.cpp:105:6:virtual void Gpio::SetTogglePin()	16	static
+../src/1-modulos/02-gpio/Gpio.cpp:110:9:virtual uint8_t Gpio::SetDirOutputs()	16	static
+../src/1-modulos/02-gpio/Gpio.cpp:121:9:virtual uint8_t Gpio::SetDirInputs()	16	static
+../src/1-modulos/02-gpio/Gpio.cpp:132:9:uint8_t Gpio::SetToggleDir()	16	static
+../src/1-modulos/02-gpio/Gpio.cpp:140:9:virtual uint8_t Gpio::GetPin() const	32	static
+../src/1-modulos/02-gpio/Gpio.cpp:151:9:virtual uint8_t Gpio::SetPinModeOut()	32	static
+../src/1-modulos/02-gpio/Gpio.cpp:160:9:virtual uint8_t Gpio::SetPinModeIn()	24	static
+../src/1-modulos/02-gpio/Gpio.cpp:176:8:Gpio& Gpio::operator=(bool)	16	static
+../src/1-modulos/02-gpio/Gpio.cpp:185:6:bool Gpio::operator==(bool)	16	static
+../src/1-modulos/02-gpio/Gpio.cpp:192:6:bool Gpio::operator==(Gpio&)	24	static
+../src/1-modulos/02-gpio/Gpio.cpp:198:1:Gpio::operator bool()	16	static

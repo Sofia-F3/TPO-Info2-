@@ -1,0 +1,6 @@
+../src/1-modulos/sensor/Color/SensorColor.cpp:17:1:SensorColor::SensorColor()	24	static
+../src/1-modulos/sensor/Color/SensorColor.cpp:22:9:uint8_t SensorColor::SinObjeto(Color)	16	static
+../src/1-modulos/sensor/Color/SensorColor.cpp:31:9:uint8_t SensorColor::Obtener_color()	32	static
+../src/1-modulos/sensor/Color/SensorColor.cpp:56:6:void SensorColor::White_calibration()	16	static
+../src/1-modulos/sensor/Color/SensorColor.cpp:62:1:SensorColor::~SensorColor()	16	static
+../src/1-modulos/sensor/Color/SensorColor.cpp:62:1:virtual SensorColor::~SensorColor()	16	static

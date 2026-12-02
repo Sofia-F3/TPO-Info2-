@@ -1,0 +1,7 @@
+../src/1-modulos/08-Timers/Timers.cpp:10:1:Timers::Timers(uint8_t)	32	static
+/home/martina/Documentos/facultad/info2/Cinta/Cinta/src/1-modulos/05-timer/../04-PerifericosTemporizados/perifericotemporizado.h:30:7:constexpr PerifericoTemporizado& PerifericoTemporizado::operator=(const PerifericoTemporizado&)	16	static
+/home/martina/Documentos/facultad/info2/Cinta/Cinta/src/1-modulos/05-timer/Timer.h:15:7:constexpr Timer& Timer::operator=(const Timer&)	16	static
+../src/1-modulos/08-Timers/Timers.cpp:16:9:Timers& Timers::operator<<(Timer&)	16	static
+../src/1-modulos/08-Timers/Timers.cpp:28:8:Timer& Timers::operator[](uint8_t)	16	static
+../src/1-modulos/08-Timers/Timers.cpp:37:1:Timers::~Timers()	24	static
+../src/1-modulos/08-Timers/Timers.cpp:37:1:virtual Timers::~Timers()	16	static

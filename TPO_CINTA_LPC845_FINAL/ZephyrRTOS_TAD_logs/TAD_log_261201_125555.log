@@ -1,0 +1,10 @@
+"Task Aware Debugger for GDB" version 25.6.0 (202506250844)
+Copyright 2016-2025 NXP
+==================================
+12:34:57.317 INFO: [ZephyrRTOS] .config file could not be read [C:\Users\sofia\OneDrive\Documentos\GitHub\TPO-Info2-\TPO_CINTA_LPC845_FINAL\codigoCinta\Debug\.config (El sistema no puede encontrar el archivo especificado)]
+12:34:57.318 INFO: [TadModel] DSF session ID 9 has started.
+12:35:01.786 INFO: [TadState] TAD state changed: DEBUG_STARTED -> DEBUG_INIT_0 (RESUMED, USER_REQUEST)
+12:35:01.818 INFO: [TadState] TAD state changed: DEBUG_INIT_0 -> DEBUG_INIT_1 (SUSPENDED, SIGNAL)
+12:35:03.775 INFO: [TadState] TAD state changed: DEBUG_INIT_1 -> DEBUG_SUSPENDED (RESUMED, USER_REQUEST)
+12:35:03.897 INFO: [TadState] TAD state changed: DEBUG_SUSPENDED -> DEBUG_SUSPENDED (SUSPENDED, BREAKPOINT)
+12:55:55.756 INFO: [TadModel] DSF session ID 9 has ended.

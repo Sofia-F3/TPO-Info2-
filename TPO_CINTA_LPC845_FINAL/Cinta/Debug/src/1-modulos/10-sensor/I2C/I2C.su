@@ -1,0 +1,7 @@
+../src/1-modulos/10-sensor/I2C/I2C.cpp:16:1:I2C::I2C(uint8_t, uint8_t, uint8_t*, uint8_t*)	48	static
+../src/1-modulos/10-sensor/I2C/I2C.cpp:95:6:void I2C::SetMaster()	16	static
+../src/1-modulos/10-sensor/I2C/I2C.cpp:106:6:void I2C::SetSlave()	16	static
+../src/1-modulos/10-sensor/I2C/I2C.cpp:115:9:uint8_t I2C::startRead(uint32_t, uint8_t)	32	static
+../src/1-modulos/10-sensor/I2C/I2C.cpp:156:6:void I2C::startWrite(uint32_t, uint8_t, uint32_t)	24	static
+../src/1-modulos/10-sensor/I2C/I2C.cpp:206:1:I2C::~I2C()	16	static
+../src/1-modulos/10-sensor/I2C/I2C.cpp:206:1:virtual I2C::~I2C()	16	static
