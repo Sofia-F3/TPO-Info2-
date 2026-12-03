@@ -4,8 +4,8 @@
         <nombre>CintaTransportadora</nombre>
         <autores/>
         <creacion>20-08-2026 12:30:16</creacion>
-        <modificacion>15-09-2026 20:04:08</modificacion>
-        <carpeta>/home/martina/Documentos/facultad/CintaTransportadora</carpeta>
+        <modificacion>03-12-2026 14:08:56</modificacion>
+        <carpeta>C:/Users/sofia/OneDrive/Documentos/GitHub/TPO-Info2-</carpeta>
         <descripcion/>
     </general>
     <configuracion>
@@ -91,21 +91,21 @@
                 <transiciones>
                     <tr0>
                         <idEvento>estado == Verde</idEvento>
-                        <idAcciones>m_servo_azul0(),m_servo_rojo0(),m_servo_verde45(),Cant_verde += 1</idAcciones>
+                        <idAcciones>m_servo_azul0(),m_servo_rojo0(),m_servo_verde45()</idAcciones>
                         <idProxEstado>estado1</idProxEstado>
                         <midPos>-780,-474</midPos>
                         <textPos>13,-90</textPos>
                     </tr0>
                     <tr1>
                         <idEvento>estado == Rojo</idEvento>
-                        <idAcciones>m_servo_verde0(),m_servo_azul0(),m_Servo_rojo45(),Cant_Rojo += 1</idAcciones>
+                        <idAcciones>m_servo_verde0(),m_servo_azul0(),m_Servo_rojo45()</idAcciones>
                         <idProxEstado>estado3</idProxEstado>
                         <midPos>-1061,-460</midPos>
                         <textPos>-138,-77</textPos>
                     </tr1>
                     <tr2>
                         <idEvento>estado == Azul</idEvento>
-                        <idAcciones>Cant_azul += 1,m_servo_rojo0(),m_servo_verde0(),m_servo_azul45()</idAcciones>
+                        <idAcciones>m_servo_rojo0(),m_servo_verde0(),m_servo_azul45()</idAcciones>
                         <idProxEstado>estado2</idProxEstado>
                         <midPos>-841,-365</midPos>
                         <textPos>5,41</textPos>
